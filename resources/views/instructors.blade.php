@@ -87,7 +87,7 @@
                 </div>
                 <div class="row my-2 staff-block rounded shadow">
                     <div class="col-sm col-md-3">
-{{--                        <img src="/images/missmadalyn.jpg" alt="headshot" class="img-fluid rounded">--}}
+                        <img src="/images/missmadalyn.jpg" alt="headshot" class="img-fluid rounded">
                     </div>
                     <div class="col-sm col-md-9 d-flex align-items-center">
                         <div>
